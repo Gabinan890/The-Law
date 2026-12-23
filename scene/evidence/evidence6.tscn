@@ -1,0 +1,78 @@
+[gd_scene format=3 uid="uid://dt2lan4lxe1fu"]
+
+[ext_resource type="Texture2D" uid="uid://b2y1eoy7jw2wx" path="res://assets/backgrounds/dossier-prova.png" id="1_7jawy"]
+[ext_resource type="FontFile" uid="uid://bls2vj8urwbx3" path="res://assets/PressStart2P-Regular.ttf" id="2_3p7w6"]
+[ext_resource type="Texture2D" uid="uid://cocvoi7khpw2h" path="res://assets/X.png" id="3_mp06e"]
+
+[node name="evidence2" type="Control" unique_id=494889876]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=282635767]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_7jawy")
+
+[node name="Label" type="Label" parent="." unique_id=1232029905]
+modulate = Color(0, 0, 0, 1)
+layout_mode = 0
+offset_left = 165.0
+offset_top = 13.0
+offset_right = 257.0
+offset_bottom = 176.0
+theme_override_fonts/font = ExtResource("2_3p7w6")
+theme_override_font_sizes/font_size = 4
+
+[node name="Label2" type="Label" parent="." unique_id=1433974211]
+modulate = Color(0, 0, 0, 1)
+layout_mode = 0
+offset_left = 68.0
+offset_top = 24.0
+offset_right = 160.0
+offset_bottom = 177.0
+theme_override_fonts/font = ExtResource("2_3p7w6")
+theme_override_font_sizes/font_size = 4
+text = "A simple pen found on 
+the floor at the bank
+that was attacked.
+On it there ar the 
+sign of a Palermitan
+association that sells
+digital device.
+The name of the 
+company:
+-Palermo computer"
+
+[node name="Label3" type="Label" parent="." unique_id=809065346]
+modulate = Color(0, 0, 0, 1)
+layout_mode = 0
+offset_left = 67.0
+offset_top = 4.0
+offset_right = 155.0
+offset_bottom = 20.0
+theme_override_fonts/font = ExtResource("2_3p7w6")
+theme_override_font_sizes/font_size = 5
+text = "14/02/2028
+object: pen"
+
+[node name="exit" type="Button" parent="." unique_id=730312838]
+custom_minimum_size = Vector2(5, 5)
+layout_mode = 0
+offset_left = 243.0
+offset_top = -2.0
+offset_right = 259.0
+offset_bottom = 14.0
+icon = ExtResource("3_mp06e")
+flat = true
+icon_alignment = 1
+expand_icon = true
+
+[connection signal="pressed" from="exit" to="." method="_on_exit_pressed"]

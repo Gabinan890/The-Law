@@ -1,0 +1,122 @@
+[gd_scene format=3 uid="uid://cjfswd0y88yje"]
+
+[ext_resource type="Texture2D" uid="uid://cmabh0h4lllm4" path="res://assets/backgrounds/table-evidence.png" id="1_4q34w"]
+[ext_resource type="Script" uid="uid://dgeaf0mu2bfxm" path="res://script/first_scene.gd" id="1_q77l7"]
+[ext_resource type="Texture2D" uid="uid://t7o3x6t8j4bs" path="res://assets/documents.png" id="2_q77l7"]
+[ext_resource type="Texture2D" uid="uid://bx5r1kafx2f2q" path="res://assets/help.png" id="3_mnmx3"]
+
+[node name="first_scene" type="Control" unique_id=200984471]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_q77l7")
+
+[node name="table" type="TextureRect" parent="." unique_id=1584872470]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_4q34w")
+
+[node name="evidence_1" type="Button" parent="." unique_id=1954035994]
+custom_minimum_size = Vector2(46, 46)
+layout_mode = 1
+offset_left = 17.0
+offset_top = -3.0
+offset_right = 67.0
+offset_bottom = 47.0
+icon = ExtResource("2_q77l7")
+flat = true
+expand_icon = true
+
+[node name="evidence_2" type="Button" parent="." unique_id=1589964038]
+custom_minimum_size = Vector2(46, 46)
+layout_mode = 1
+offset_left = 92.0
+offset_top = 41.0
+offset_right = 142.0
+offset_bottom = 91.0
+icon = ExtResource("2_q77l7")
+flat = true
+expand_icon = true
+
+[node name="evidence_3" type="Button" parent="." unique_id=1207714685]
+custom_minimum_size = Vector2(46, 46)
+layout_mode = 1
+offset_left = 173.0
+offset_top = -3.0
+offset_right = 223.0
+offset_bottom = 47.0
+icon = ExtResource("2_q77l7")
+flat = true
+expand_icon = true
+
+[node name="evidence_4" type="Button" parent="." unique_id=1841935884]
+custom_minimum_size = Vector2(46, 46)
+layout_mode = 1
+offset_left = 94.0
+offset_top = 88.0
+offset_right = 144.0
+offset_bottom = 138.0
+icon = ExtResource("2_q77l7")
+flat = true
+expand_icon = true
+
+[node name="evidence_5" type="Button" parent="." unique_id=598457399]
+custom_minimum_size = Vector2(46, 46)
+layout_mode = 1
+offset_left = 19.0
+offset_top = 89.0
+offset_right = 69.0
+offset_bottom = 139.0
+icon = ExtResource("2_q77l7")
+flat = true
+expand_icon = true
+
+[node name="evidence_6" type="Button" parent="." unique_id=1323650353]
+custom_minimum_size = Vector2(46, 46)
+layout_mode = 1
+offset_left = 253.0
+offset_top = 133.0
+offset_right = 303.0
+offset_bottom = 183.0
+icon = ExtResource("2_q77l7")
+flat = true
+expand_icon = true
+
+[node name="evidence_7" type="Button" parent="." unique_id=1522587226]
+custom_minimum_size = Vector2(46, 46)
+layout_mode = 1
+offset_left = 182.0
+offset_top = 89.0
+offset_right = 232.0
+offset_bottom = 139.0
+icon = ExtResource("2_q77l7")
+flat = true
+expand_icon = true
+
+[node name="hint" type="Button" parent="." unique_id=514655112]
+custom_minimum_size = Vector2(16, 16)
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -32.0
+offset_top = 5.0
+offset_right = -8.0
+offset_bottom = 29.0
+grow_horizontal = 0
+icon = ExtResource("3_mnmx3")
+flat = true
+icon_alignment = 1
+
+[connection signal="pressed" from="evidence_1" to="." method="_on_evidence_1_pressed"]
+[connection signal="pressed" from="evidence_2" to="." method="_on_evidence_2_pressed"]
+[connection signal="pressed" from="evidence_3" to="." method="_on_evidence_3_pressed"]
+[connection signal="pressed" from="evidence_4" to="." method="_on_evidence_4_pressed"]
+[connection signal="pressed" from="hint" to="." method="_on_hint_pressed"]
