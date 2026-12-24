@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://6xkhd2660vlq"]
+
+[ext_resource type="Texture2D" uid="uid://t7o3x6t8j4bs" path="res://assets/documents.png" id="1_rbpm3"]
+
+[node name="evidence4_inventory" type="Control" unique_id=1771732076]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Documents" type="Button" parent="." unique_id=371789984]
+layout_mode = 1
+offset_right = 24.0
+offset_bottom = 24.0
+icon = ExtResource("1_rbpm3")
+flat = true

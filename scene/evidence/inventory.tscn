@@ -12,58 +12,16 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_wjny4")
 
+[node name="TextureRect" type="TextureRect" parent="." unique_id=290523164]
+layout_mode = 0
+offset_right = 320.0
+offset_bottom = 180.0
+texture = ExtResource("2_3ch86")
+
 [node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1184431142]
 propagate_maximum_size = false
 layout_mode = 1
-anchors_preset = 4
-anchor_top = 0.5
-anchor_bottom = 0.5
-offset_left = 1.9999999
-offset_top = -87.0
-offset_right = 18.0
-offset_bottom = 130.49998
-grow_vertical = 2
+offset_right = 21.0
+offset_bottom = 225.0
 scale = Vector2(0.8, 0.8)
 alignment = 1
-
-[node name="evidence1" parent="VBoxContainer" unique_id=1609738166]
-z_index = 1
-layout_mode = 2
-
-[node name="evidence2" parent="VBoxContainer" unique_id=429538768]
-z_index = 1
-layout_mode = 2
-text = "ev.2"
-
-[node name="evidence3" parent="VBoxContainer" unique_id=84744854]
-z_index = 1
-layout_mode = 2
-text = "ev.3"
-
-[node name="evidence4" parent="VBoxContainer" unique_id=806766424]
-z_index = 1
-layout_mode = 2
-text = "ev.4"
-
-[node name="evidence5" parent="VBoxContainer" unique_id=837195966]
-z_index = 1
-layout_mode = 2
-text = "ev.4"
-
-[node name="evidence6" parent="VBoxContainer" unique_id=1580505144]
-z_index = 1
-layout_mode = 2
-text = "ev.4"
-
-[node name="evidence7" parent="VBoxContainer" unique_id=1784673727]
-z_index = 1
-layout_mode = 2
-text = "ev.4"
-
-[node name="TextureRect" type="TextureRect" parent="." unique_id=290523164]
-layout_mode = 0
-offset_right = 40.0
-offset_bottom = 40.0
-texture = ExtResource("2_3ch86")
-
-[connection signal="ready" from="VBoxContainer" to="." method="_on_v_box_container_ready"]

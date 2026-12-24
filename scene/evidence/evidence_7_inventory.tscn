@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://b61md848y67xv"]
+
+[ext_resource type="Texture2D" uid="uid://t7o3x6t8j4bs" path="res://assets/documents.png" id="1_pi4kp"]
+
+[node name="evidence7_inventory" type="Control" unique_id=1771732076]
+layout_mode = 3
+anchors_preset = 0
+
+[node name="Documents" type="Button" parent="." unique_id=371789984]
+layout_mode = 1
+offset_right = 24.0
+offset_bottom = 24.0
+icon = ExtResource("1_pi4kp")
+flat = true

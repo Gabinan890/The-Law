@@ -86,13 +86,13 @@ mafia, but the Sicilian"
 [node name="Label3" type="Label" parent="." unique_id=809065346]
 modulate = Color(0, 0, 0, 1)
 layout_mode = 0
-offset_left = 67.0
-offset_top = 4.0
-offset_right = 155.0
-offset_bottom = 20.0
+offset_left = 68.0
+offset_top = 7.0
+offset_right = 156.0
+offset_bottom = 23.0
 theme_override_fonts/font = ExtResource("2_xfra5")
-theme_override_font_sizes/font_size = 5
-text = "23/01/2028
+theme_override_font_sizes/font_size = 4
+text = "23/01/2028  -Messina
 object: gun"
 
 [node name="exit" type="Button" parent="." unique_id=730312838]
@@ -130,4 +130,4 @@ icon_alignment = 1
 expand_icon = true
 
 [connection signal="pressed" from="exit" to="." method="_on_exit_pressed"]
-[connection signal="pressed" from="accept" to="." method="_on_accept_pressed"]
+[connection signal="pressed" from="accept" to="." method="_on_accept_button_pressed"]

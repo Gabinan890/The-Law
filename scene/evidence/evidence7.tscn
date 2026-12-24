@@ -1,16 +1,22 @@
 [gd_scene format=3 uid="uid://b57e3vp4uqwac"]
 
 [ext_resource type="Texture2D" uid="uid://b2y1eoy7jw2wx" path="res://assets/backgrounds/dossier-prova.png" id="1_h2p78"]
+[ext_resource type="Script" uid="uid://7eg8abjb2cdp" path="res://script/evidence_7.gd" id="1_w8lo3"]
+[ext_resource type="Texture2D" uid="uid://t7o3x6t8j4bs" path="res://assets/documents.png" id="2_345da"]
 [ext_resource type="FontFile" uid="uid://bls2vj8urwbx3" path="res://assets/PressStart2P-Regular.ttf" id="2_ph8er"]
 [ext_resource type="Texture2D" uid="uid://cocvoi7khpw2h" path="res://assets/X.png" id="3_w8lo3"]
+[ext_resource type="Texture2D" uid="uid://sjdai5g03ch0" path="res://assets/barra-minore.png" id="5_345da"]
 
-[node name="evidence2" type="Control" unique_id=494889876]
+[node name="evidence7" type="Control" unique_id=494889876]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_w8lo3")
+evidence_scene_path = "uid://b57e3vp4uqwac"
+evidence_icon = ExtResource("2_345da")
 
 [node name="TextureRect" type="TextureRect" parent="." unique_id=282635767]
 layout_mode = 1
@@ -75,4 +81,27 @@ flat = true
 icon_alignment = 1
 expand_icon = true
 
+[node name="accept" type="Button" parent="." unique_id=302246950]
+custom_minimum_size = Vector2(48, 32)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 35.0
+offset_top = 63.0
+offset_right = 59.0
+offset_bottom = 79.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("2_ph8er")
+theme_override_font_sizes/font_size = 5
+text = "Accept"
+icon = ExtResource("5_345da")
+flat = true
+icon_alignment = 1
+expand_icon = true
+
 [connection signal="pressed" from="exit" to="." method="_on_exit_pressed"]
+[connection signal="pressed" from="accept" to="." method="_on_accept_button_pressed"]

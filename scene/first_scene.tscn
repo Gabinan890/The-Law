@@ -119,4 +119,7 @@ icon_alignment = 1
 [connection signal="pressed" from="evidence_2" to="." method="_on_evidence_2_pressed"]
 [connection signal="pressed" from="evidence_3" to="." method="_on_evidence_3_pressed"]
 [connection signal="pressed" from="evidence_4" to="." method="_on_evidence_4_pressed"]
+[connection signal="pressed" from="evidence_5" to="." method="_on_evidence_5_pressed"]
+[connection signal="pressed" from="evidence_6" to="." method="_on_evidence_6_pressed"]
+[connection signal="pressed" from="evidence_7" to="." method="_on_evidence_7_pressed"]
 [connection signal="pressed" from="hint" to="." method="_on_hint_pressed"]

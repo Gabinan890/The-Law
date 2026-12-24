@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://vdhqdah3mkkb"]
+
+[ext_resource type="Texture2D" uid="uid://t7o3x6t8j4bs" path="res://assets/documents.png" id="1_qvn1f"]
+[ext_resource type="Script" uid="uid://bovboq2i2eo5t" path="res://script/evidence_2_inventory.gd" id="1_s2wl1"]
+
+[node name="evidence2_inventory" type="Control" unique_id=1771732076]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_s2wl1")
+
+[node name="Documents" type="Button" parent="." unique_id=371789984]
+layout_mode = 0
+offset_right = 24.0
+offset_bottom = 24.0
+icon = ExtResource("1_qvn1f")
+flat = true
+
+[connection signal="pressed" from="Documents" to="." method="_on_documents_pressed"]
