@@ -23,12 +23,38 @@ var evidence7_accepted: bool = false
 const evidence1_button = "res://scene/evidence/evidence_1_inventory.tscn"
 const evidence2_button = "res://scene/evidence/evidence_2_inventory.tscn"
 const evidence3_button = "res://scene/evidence/evidence_3_inventory.tscn"
-const evidecne4_button = "res://scene/evidence/evidence_4_inventory.tscn"
+const evidence4_button = "res://scene/evidence/evidence_4_inventory.tscn"
 const evidence5_button = "res://scene/evidence/evidence_5_inventory.tscn"
 const evidence6_button = "res://scene/evidence/evidence_6_inventory.tscn"
 const evidence7_button = "res://scene/evidence/evidence_7_inventory.tscn"
+
+var evidence1_button_true = null
+var evidence2_button_true = null
+var evidence3_button_true = null
+var evidence4_button_true = null
+var evidence5_button_true = null
+var evidence6_button_true = null
+var evidence7_button_true = null
+
+var button1: bool = false
+var button2: bool = false
+var button3: bool = false
+var button4: bool = false
+var button5: bool = false
+var button6: bool = false
+var button7: bool = false
+
+const evidence1_dossier_scene = "res://scene/evidence/evidence-1-dossier.tscn"
+const evidence2_dossier_scene = "res://scene/evidence/evidence-2-dossier.tscn"
+const evidence3_dossier_scene = "res://scene/evidence/evidence-3-dossier.tscn"
+const evidence4_dossier_scene = "res://scene/evidence/evidence-4-dossier.tscn"
+const evidence5_dossier_scene = "res://scene/evidence/evidence-5-dossier.tscn"
+const evidence6_dossier_scene = "res://scene/evidence/evidence-6-dossier.tscn"
+const evidence7_dossier_scene = "res://scene/evidence/evidence-7-dossier.tscn"
+
+var stupidity_time
 	
-var stupid_counter
+var stupid_counter: bool = false
 var evidence1_button_Pressed: bool = false
 var evidence2_button_Pressed: bool = false
 var evidence3_button_Pressed: bool = false

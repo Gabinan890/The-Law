@@ -4,6 +4,7 @@
 [ext_resource type="Script" uid="uid://cpmu4b8j6kl3v" path="res://script/evidence_6_inventory.gd" id="1_sac7q"]
 
 [node name="evidence6_inventory" type="Control" unique_id=1771732076]
+custom_minimum_size = Vector2(16, 16)
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -13,6 +14,7 @@ grow_vertical = 2
 script = ExtResource("1_sac7q")
 
 [node name="Documents" type="Button" parent="." unique_id=371789984]
+custom_minimum_size = Vector2(16, 16)
 layout_mode = 1
 offset_right = 24.0
 offset_bottom = 24.0
