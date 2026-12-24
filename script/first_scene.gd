@@ -25,5 +25,5 @@ func _on_evidence_7_pressed():
 	get_tree().change_scene_to_file(Global.evidence7)
 	
 func _process(delta):
-	if(Input.is_action_pressed("tab")):
+	if(Input.is_action_just_pressed("tab")):
 		get_tree().change_scene_to_file(Global.inventory)

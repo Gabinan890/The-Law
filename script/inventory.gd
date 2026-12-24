@@ -639,6 +639,8 @@ func _ready():
 								Global.evidence7_button_true = illusion_evidence7.instantiate()
 								$VBoxContainer.add_child(Global.evidence7_button_true)														
 func _process(delta: float):
+	if(Input.is_action_just_pressed("tab")):
+		get_tree().change_scene_to_file(Global.first_scene)	
 	if(Global.evidence1_button_Pressed):
 		var illusion_dossier1 = load(Global.evidence1_dossier_scene)
 		var dossier1 = illusion_dossier1.instantiate()
@@ -701,3 +703,4 @@ func _process(delta: float):
 	if(Global.button7 and is_instance_valid(Global.evidence7_button_true)):
 		Global.evidence7_button_true.queue_free()
 		Global.evidence7_button_true = null
+		
