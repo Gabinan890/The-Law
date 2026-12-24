@@ -32,13 +32,17 @@ for this project I've used Godot 4 for the development of the game,
 LibreSprite for making my assets and CakeWalk for making my soundtrack.
 
 - Some preview during the development
+
 The menu screen:
+	
 <img src="screenshot/menu-screen.png" width="600">
 
 Preview of the first cutscene:
+	
 <img src="screenshot/cutscene-preview.png" width="600">
 
 The start of the game:
+	
 <img src="screenshot/start-of-the-game.png" width="600">
 
 - Controls
