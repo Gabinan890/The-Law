@@ -1,8 +1,10 @@
 extends Node
 
 const first_scene = "res://scene/first_scene.tscn"
+const second_scene = "res://scene/second_scene.tscn"
 const first_hint = "res://scene/first_hint.tscn"
 const first_cutscene = "res://scene/first_cutscene.tscn"
+const second_cutscene = "res://scene/second_cutscene.tscn"
 const evidence1 = "res://scene/evidence/evidence1.tscn"
 const evidence2 = "res://scene/evidence/evidence2.tscn"
 const evidence3 = "res://scene/evidence/evidence3.tscn"
@@ -10,7 +12,7 @@ const evidence4 = "res://scene/evidence/evidence4.tscn"
 const evidence5 = "res://scene/evidence/evidence5.tscn"
 const evidence6 = "res://scene/evidence/evidence6.tscn"
 const evidence7 = "res://scene/evidence/evidence7.tscn"
-const inventory = "res://scene/evidence/inventory.tscn"
+const inventory = "res://scene/inventory.tscn"
 
 var evidence1_accepted: bool = false
 var evidence2_accepted: bool = false

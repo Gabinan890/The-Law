@@ -27,3 +27,5 @@ func _on_evidence_7_pressed():
 func _process(delta):
 	if(Input.is_action_just_pressed("tab")):
 		get_tree().change_scene_to_file(Global.inventory)
+	if(Input.is_action_just_pressed("invio")):
+		get_tree().change_scene_to_file(Global.second_cutscene)

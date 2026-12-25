@@ -33,30 +33,24 @@ texture = ExtResource("2_ruepe")
 [node name="Label" type="Label" parent="." unique_id=912550416]
 layout_mode = 0
 offset_left = 48.0
-offset_top = 35.0
+offset_top = 40.0
 offset_right = 176.0
-offset_bottom = 158.0
+offset_bottom = 163.0
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_fonts/font = ExtResource("3_quegw")
 theme_override_font_sizes/font_size = 4
-text = "Found in a bar after a shooting 
-with only 5 deaths, 
-investigators said that it was 
-only a fight between gangs, but 
-all the evidence suggests that 
-it was an execution instead of 
-a simple fight in a bar.
-The victims are:
--A Balkan mafia boss
--A French business man
--A local gang leader
--2 armed men
-
-All the evidence of 
-the case suggest that
-they were plotting
-agaist the sicilian 
-mafia, but the Sicilian"
+text = "The police found an entire 
+truck full of PCs from Palermo
+Computer, all the PC were 
+hiding packs of drugs, there 
+are no details. The CEO was
+considered a victim and he says 
+that they were stolen from 
+someone. All evidence was 
+burned in a fire before the 
+arrival of the prosecutor only 
+this document was 
+secured."
 
 [node name="Label2" type="Label" parent="." unique_id=290578847]
 layout_mode = 0
@@ -67,8 +61,8 @@ offset_bottom = 28.0
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_fonts/font = ExtResource("3_quegw")
 theme_override_font_sizes/font_size = 5
-text = "23/01/2028    -Messina
-object: gun"
+text = "25/02/2028    -Messina
+object: Report"
 
 [node name="Label3" type="Label" parent="." unique_id=859857736]
 layout_mode = 0
@@ -79,19 +73,6 @@ offset_bottom = 116.0
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_fonts/font = ExtResource("3_quegw")
 theme_override_font_sizes/font_size = 4
-text = "mafia boss discovered the 
-plotting aganist him and 
-ordered their execution. All 
-the evidence was hidden by the 
-police and the case was 
-archived as a simple fight in a 
-bar.The gun was a Beretta 
-Serie 92FS 9x19mm the gun and 
-all the evidence were burned in 
-a fire in the police evidence 
-archive just before the arrival 
-of the prosecutor, only this 
-document was secured."
 
 [node name="remove" type="Button" parent="." unique_id=1966355968]
 custom_minimum_size = Vector2(48, 32)
