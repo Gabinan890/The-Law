@@ -52,6 +52,7 @@ The start of the game:
 - Controls
 `Left-click` for action
 `TAB` to open the inventory
+`Return` to go in the next scene or to advance a dialogue
 
 - AI disclosure
 

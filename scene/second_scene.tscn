@@ -1,6 +1,10 @@
 [gd_scene format=3 uid="uid://rsffd3v4sj8r"]
 
-[ext_resource type="Texture2D" uid="uid://bmteciu0bi4q2" path="res://assets/backgrounds/sfondo-scorrimento.png" id="1_iet1s"]
+[ext_resource type="Texture2D" uid="uid://buvly02ycn07" path="res://assets/Background-table-deposition.png" id="1_2w8oy"]
+[ext_resource type="Script" uid="uid://cl452rhqdrvf7" path="res://script/second_scene.gd" id="1_m8hce"]
+[ext_resource type="Texture2D" uid="uid://cq1bxikncrod4" path="res://assets/character.png" id="2_bkxmg"]
+[ext_resource type="Texture2D" uid="uid://1rots6gw2v50" path="res://assets/conversation.png" id="3_m8hce"]
+[ext_resource type="FontFile" uid="uid://bls2vj8urwbx3" path="res://assets/PressStart2P-Regular.ttf" id="4_bkxmg"]
 
 [node name="Control" type="Control" unique_id=456910690]
 layout_mode = 3
@@ -9,9 +13,47 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_m8hce")
 
 [node name="TextureRect" type="TextureRect" parent="." unique_id=722294608]
 layout_mode = 0
 offset_right = 40.0
 offset_bottom = 40.0
-texture = ExtResource("1_iet1s")
+texture = ExtResource("1_2w8oy")
+
+[node name="Character" type="Sprite2D" parent="." unique_id=1060274366]
+position = Vector2(70.5, 88.5)
+scale = Vector2(2.8125, 2.8125)
+texture = ExtResource("2_bkxmg")
+
+[node name="Conversation" type="TextureRect" parent="." unique_id=1421954047]
+layout_mode = 0
+offset_left = 47.0
+offset_top = 63.0
+offset_right = 367.0
+offset_bottom = 243.0
+scale = Vector2(0.86406255, 0.675)
+texture = ExtResource("3_m8hce")
+
+[node name="Label" type="Label" parent="." unique_id=1973838612]
+layout_mode = 0
+offset_right = 92.0
+offset_bottom = 13.0
+theme_override_fonts/font = ExtResource("4_bkxmg")
+theme_override_font_sizes/font_size = 4
+text = "press return to continue"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label2" type="Label" parent="." unique_id=473734885]
+layout_mode = 0
+offset_left = 65.0
+offset_top = 134.0
+offset_right = 307.0
+offset_bottom = 171.0
+theme_override_fonts/font = ExtResource("4_bkxmg")
+theme_override_font_sizes/font_size = 5
+text = "In a trial proof are important but witnesses
+are more important for prove you argumantation
+in front of a judge.
+Let's do some practice."
