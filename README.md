@@ -60,6 +60,8 @@ I've used the support of AI to correct my English texts and for having some
 rapid tips for correct the syntax of the code but everything in this project 
 is written by me.
 
+- Itch.io page: `https://gabinan890.itch.io/the-law`
+
 - License
 
 This game is licensed under the GNU General Public License v3.0 (GPL-3.0).
